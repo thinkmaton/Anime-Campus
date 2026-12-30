@@ -1,4 +1,4 @@
-import{j as U}from"./index-dOuY746m.js";import{gameLibrary as P}from"./game-BiAaZxr6.js";import{m as G}from"./actors-DE6gZ7yS.js";import{M as y,J as A,o as C,E as B,i as D,G as V,j as X,k as R,l as Y}from"./three-Ddud0kz7.js";import"./preload-helper-DMGCcr4D.js";import"./GLTFLoader-DRNjMpVT.js";import"./lowerShoes-BG-LkQNY.js";import"./crest-BisTxZq_.js";const Z=`
+import{j as U}from"./index-DtsTzzQ0.js";import{gameLibrary as P}from"./game-BiAaZxr6.js";import{m as G}from"./actors-D1BabgMR.js";import{M as y,J as A,o as C,E as B,i as D,G as V,j as X,k as R,l as Y}from"./three-Ddud0kz7.js";import"./preload-helper-DMGCcr4D.js";import"./GLTFLoader-DRNjMpVT.js";import"./lowerShoes-BG-LkQNY.js";import"./crest-BisTxZq_.js";const Z=`
  vec2 p=(vMapUv-vec2(.5,0.))*236.;
  vec4 paint;
  vec2 dx=dFdx(vMapUv), dy=dFdy(vMapUv);
